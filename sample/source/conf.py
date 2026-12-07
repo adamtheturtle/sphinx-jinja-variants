@@ -104,7 +104,7 @@ def _config_registrar(app: object, /) -> _ConfigRegistrar:
     return app
 
 
-def setup(app: Sphinx) -> ExtensionMetadata:
+def setup(app: Sphinx, /) -> ExtensionMetadata:
     """Register this consumer's directive and variant choices."""
     registrar = _config_registrar(app)
     registrar.add_config_value("platform_contexts", {}, "env", dict)
