@@ -2217,16 +2217,16 @@ wheels = [
 
 [[package]]
 name = "sphinx-section-include"
-version = "2026.11.2.4"
+version = "2026.11.2.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "docutils" },
     { name = "sphinx", version = "9.1.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
     { name = "sphinx", version = "9.2.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ef/d9/6ad672ab5573d6d10214e198b125f159b45572f5625ed7066fe171090f78/sphinx_section_include-2026.11.2.4.tar.gz", hash = "sha256:6ae18e853fd08a063dce3621cd51da8c75a02f4b8410b6fabc46a88abb65bb2b", size = 165061, upload-time = "2026-11-02T20:24:44.037Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0e/83/7281695c91824ecf083941412a6cbc00b5ff5065b9727bc3d90b145fec80/sphinx_section_include-2026.11.2.5.tar.gz", hash = "sha256:a6fcc8e33dde4f38d00bd4203b9cad42a173d93917a0766e0a34b2689e5de27a", size = 167393, upload-time = "2026-11-02T21:30:09.17Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e0/14/357c8891796ea0787b42748888642e65b0aff8bd2724d0b0ea97fcc93be2/sphinx_section_include-2026.11.2.4-py3-none-any.whl", hash = "sha256:6b97c0361f754f7151e951a31803dd4f420518d1b31336d6ab5445cafc36a7ff", size = 11281, upload-time = "2026-11-02T20:24:42.628Z" },
+    { url = "https://files.pythonhosted.org/packages/8f/74/4a83a6d161e111ebd8a0a6287638feba5d84a841706c67994f9b1037674f/sphinx_section_include-2026.11.2.5-py3-none-any.whl", hash = "sha256:dd8db3b9488f22a987f5a03f20b2598c3a5dc4bd4da39920e20e27800deabdae", size = 12270, upload-time = "2026-11-02T21:30:07.93Z" },
 ]
 
 [[package]]
