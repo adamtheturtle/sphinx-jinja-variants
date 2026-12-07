@@ -112,3 +112,5 @@ def setup(app: Sphinx) -> ExtensionMetadata:
     return {"parallel_read_safe": True, "parallel_write_safe": True}
 
 extensions = [*extensions, "sphinx.ext.coverage"]
+
+coverage_modules = ["sphinx_jinja_variants"]
