@@ -110,7 +110,3 @@ def setup(app: Sphinx) -> ExtensionMetadata:
     registrar.add_config_value("platform_contexts", {}, "env", dict)
     app.add_directive(name="platform-instructions", cls=PlatformInstructions)
     return {"parallel_read_safe": True, "parallel_write_safe": True}
-
-extensions = [*extensions, "sphinx.ext.coverage"]
-
-coverage_modules = ["sphinx_jinja_variants"]
