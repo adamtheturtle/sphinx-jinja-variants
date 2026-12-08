@@ -509,3 +509,10 @@ forbidden_modules = [
     "docutils",
     "sphinx_section_include",
 ]
+
+[tool.fixit]
+disable = [ "fixit.rules" ]
+enable = [
+    "fixit.rules:NoNamedTuple",
+    "fixit.rules.extra:ExplicitFrozenDataclass",
+]
